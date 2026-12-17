@@ -13,7 +13,7 @@ We're students looking for internships, which puts us in the group these scams a
 
 Every posting goes through two checks.
 
-The first is a text model. It turns the posting into word and two-word-phrase features (TF-IDF) and runs a logistic regression trained on about 13,000 labelled postings. The output is the probability that the wording looks like known scams.
+The first is a text model. It turns the posting into word and two-word-phrase features (TF-IDF) and runs a logistic regression trained on about 13,001 labelled postings. The output is the probability that the wording looks like known scams.
 
 The second is a set of 11 rules we wrote for specific tactics: upfront fees, fake checks, requests for an SSN or bank details, crypto or gift-card payment, chat-app-only interviews, reshipping, pay that's too good to be true, urgency, personal email addresses and very short posts. The model learned from postings written in the 2010s, so the rules are there to catch newer tricks it has never seen. Each rule explains itself in plain English when it fires.
 
