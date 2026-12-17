@@ -1,7 +1,6 @@
 # Job Catfish Detector
 
-Paste a job or internship posting and get a 0 to 100 scam-risk score, the red flags behind it, and what to do next.
-
+Paste the a job posting or internship opportunity here to receive a scam risk score, along with specific warning signs. Arbiter Hacks V1.
 Built by Minh Triet Nguyen and Khac Trung Nguyen for Arbiter Hacks V1 (General track).
 
 ![Share of fake postings when company details are missing](assets/eda_fraud_by_signal.png)
