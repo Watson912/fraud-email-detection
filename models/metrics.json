@@ -1,0 +1,220 @@
+{
+  "threshold": 0.3785941002030377,
+  "metrics": [
+    {
+      "model": "Baseline (always 'real')",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.045
+    },
+    {
+      "model": "TF-IDF + Logistic Regression (default 0.5)",
+      "precision": 0.807,
+      "recall": 0.79,
+      "f1": 0.799,
+      "pr_auc": 0.878
+    },
+    {
+      "model": "TF-IDF + Logistic Regression (tuned threshold 0.38)",
+      "precision": 0.75,
+      "recall": 0.839,
+      "f1": 0.792,
+      "pr_auc": 0.878
+    },
+    {
+      "model": "TF-IDF + Linear SVM",
+      "precision": 0.877,
+      "recall": 0.748,
+      "f1": 0.808,
+      "pr_auc": 0.886
+    },
+    {
+      "model": "TF-IDF + metadata + LR (analysis only)",
+      "precision": 0.76,
+      "recall": 0.818,
+      "f1": 0.788,
+      "pr_auc": 0.892
+    }
+  ],
+  "baseline_accuracy": 0.955,
+  "eda": {
+    "n_real": 15258,
+    "n_fake": 714,
+    "fake_share": 0.0447,
+    "fraud_rate_by_signal": {
+      "Company logo: yes": 0.0196,
+      "Company logo: no": 0.1451,
+      "Screening questions: yes": 0.029,
+      "Screening questions: no": 0.0598,
+      "Company profile: yes": 0.0189,
+      "Company profile: no": 0.1526
+    },
+    "median_words_real": 370,
+    "median_words_fake": 244,
+    "length_hist": {
+      "bin_start": [
+        0,
+        50,
+        100,
+        150,
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1050,
+        1100,
+        1150
+      ],
+      "real": [
+        125,
+        408,
+        782,
+        1031,
+        1342,
+        1474,
+        1831,
+        1576,
+        1475,
+        1251,
+        1026,
+        747,
+        593,
+        406,
+        339,
+        220,
+        210,
+        137,
+        85,
+        73,
+        40,
+        18,
+        19,
+        9
+      ],
+      "fake": [
+        28,
+        81,
+        110,
+        80,
+        65,
+        74,
+        37,
+        42,
+        47,
+        23,
+        22,
+        28,
+        23,
+        12,
+        9,
+        8,
+        7,
+        7,
+        1,
+        6,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    "top_industries": {
+      "Oil & Energy": 0.403,
+      "Accounting": 0.3636,
+      "Hospitality": 0.1512,
+      "Health, Wellness and Fitness": 0.124,
+      "Hospital & Health Care": 0.094,
+      "Consumer Services": 0.0785,
+      "Telecommunications": 0.071,
+      "Entertainment": 0.0685
+    }
+  },
+  "top_words": [
+    [
+      "using link",
+      6.969
+    ],
+    [
+      "apply using",
+      6.418
+    ],
+    [
+      "link",
+      5.36
+    ],
+    [
+      "clerk",
+      4.848
+    ],
+    [
+      "line requirements",
+      4.599
+    ],
+    [
+      "data entry",
+      4.364
+    ],
+    [
+      "assistant",
+      4.303
+    ],
+    [
+      "offshore",
+      4.208
+    ],
+    [
+      "high school",
+      4.071
+    ],
+    [
+      "administrative",
+      3.91
+    ],
+    [
+      "clerical",
+      3.803
+    ],
+    [
+      "receptionist",
+      3.796
+    ],
+    [
+      "accion",
+      3.787
+    ],
+    [
+      "timejob",
+      3.468
+    ],
+    [
+      "administrative assistant",
+      3.394
+    ]
+  ],
+  "confusion_matrix": [
+    [
+      3012,
+      40
+    ],
+    [
+      23,
+      120
+    ]
+  ],
+  "n_train": 12777,
+  "n_test": 3195
+}
