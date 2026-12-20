@@ -3,6 +3,8 @@
 Paste the a job posting or internship opportunity here to receive a scam risk score, along with specific warning signs. Arbiter Hacks V1.
 Built by Minh Triet Nguyen and Khac Trung Nguyen for Arbiter Hacks V1 (General track).
 
+Demo video: https://youtu.be/c4_1v8T5Enk
+
 ![Share of fake postings when company details are missing](assets/eda_fraud_by_signal.png)
 
 ## Why we built it
